@@ -1,0 +1,263 @@
+/* ******************INDSTILLINGER For opgave 1-20*************** */
+/* ***************Det er herunder du skal rette:***************** */
+
+/*-------------------------------boks 1--------------------------------*/
+
+.box1 .content {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-size: 1.6rem;
+  text-shadow: 4px 5px 5px magenta;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+
+.box2 .content {
+  font-family: sans-serif;
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+
+/*-------------------------------boks 3--------------------------------*/
+
+.box3 .content {
+  color: rgb(15, 123, 33);
+  font-size: 1.4rem;
+  text-shadow: 1px 1px 2px lime;
+  text-indent: 1.6rem;
+}
+.box3 .content p::first-letter {
+  font-size: 3.1rem;
+  color: blue;
+  text-shadow: 3px 3px 3px color(green);
+}
+
+/*-------------------------------boks 4--------------------------------*/
+
+.box4 .content {
+  color: red;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+
+@font-face {
+  font-family: minFont;
+  src: url("./elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box5 .content {
+  font-family: minFont;
+  src: url("./elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  color: rgb(252, 171, 10);
+  font-size: 4rem;
+}
+
+/*-------------------------------boks 6--------------------------------*/
+
+@font-face {
+  font-family: "russianoregular";
+  src: url("./russiano/russiano-webfont.woff2") format("woff2"),
+    url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box6 .content {
+  font-family: "russianoregular";
+  src: url("./russiano/russiano-webfont.woff2") format("woff2"),
+    url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-size: 3rem;
+  color: rgb(193, 34, 34);
+}
+
+/*-------------------------------boks 7--------------------------------*/
+
+.box7 .content {
+  font-family: "Krona One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(79, 117, 221);
+  font-size: 2.6rem;
+}
+
+/*-------------------------------boks 8--------------------------------*/
+
+.box8 .content {
+  font-family: "Pacifico";
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(155, 72, 232);
+  font-size: 3.7rem;
+}
+
+/*-------------------------------boks 9--------------------------------*/
+
+.box9 .content {
+  background-color: rgb(216, 235, 166);
+  font-size: 1.16rem;
+  line-height: 1.6rem;
+}
+
+/*-------------------------------boks 10--------------------------------*/
+
+.box10 .content {
+  font-size: 1.25rem;
+  letter-spacing: 0.08rem;
+  background-color: rgb(234, 251, 246);
+}
+
+/*-------------------------------boks 11--------------------------------*/
+
+.box11 .content a {
+  color: rgb(254, 68, 1);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/*-------------------------------boks 12--------------------------------*/
+
+.box12 .content {
+  background-image: url(bg_images/himmel.jpeg);
+  font-size: 2rem;
+  color: rgb(124, 14, 14);
+  font-weight: 700;
+  background-size: 102%;
+}
+
+/*-------------------------------boks 13--------------------------------*/
+
+.box13 .content {
+  background-image: url(bg_images/himmel.jpeg);
+  background-size: ;
+  font-size: 4.3rem;
+  font-weight: 550;
+  background-clip: text;
+  color: transparent;
+}
+
+/*-------------------------------boks 14--------------------------------*/
+
+.box14 .content {
+  font-size: 1.8rem;
+  text-align: end;
+  font-style: oblique;
+  color: rgb(251, 251, 251);
+  background: linear-gradient(#d557e8, #f4c03ca5, #f31a1a);
+}
+
+/*-------------------------------boks 15--------------------------------*/
+
+.box15 .content {
+  background: url(bg_images/blomst.png),
+    linear-gradient(#feac5e, #c779d0, #4bc0c8);
+  background-position: inherit;
+  background-repeat: repeat-y;
+  font-size: 1.3rem;
+  background-size: 25%, cover;
+  background-position: right bottom;
+  background-repeat: no-repeat;
+
+  color: white;
+}
+
+/*-------------------------------boks 16--------------------------------*/
+
+.box16 .content {
+  background-image: repeating-radial-gradient(
+    circle at 0 0,
+    black,
+    maroon,
+    pink,
+    white 40px
+  );
+}
+
+/*-------------------------------boks 17--------------------------------*/
+
+.box17 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: space-around;
+  /*Kode som sætter baggrundsbillede (himmel.jpg ind)    */
+  background: url(bg_images/himmel.jpeg);
+}
+
+/*Kunne gøres smartere, men så blev det lidt for besværligt for de studerende:*/
+
+.box17 .content .kvadrat1 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+  background-image: url(bg_images/blomst.png);
+  background-size: 6rem;
+  background-color: rgb(250, 214, 73);
+
+  /*Indsæt selv blomsten med background-image og background-size*/
+
+  /*Baggrundsfarve*/
+}
+
+.box17 .content .kvadrat2 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  background-image: url(bg_images/blomst.png);
+  background-size: 6rem;
+  background-color: rgba(250, 215, 73, 0.611);
+}
+
+/*-------------------------------boks 18--------------------------------*/
+
+.box18 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: center;
+  background-image: url(bg_images/blue.jpeg);
+  background-size: cover;
+}
+
+.box18 .content .kvadrat {
+  /*Styling af boksen: width & height*/
+  width: 100px;
+
+  background-image: url(bg_images/blomst.png);
+  background-size: 100%;
+  filter: sepia();
+
+  /*Brug filter så blomsten får en sepia toning*/
+}
+
+/*-------------------------------boks 19--------------------------------*/
+
+.box19 .content {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.6rem;
+  background: url(bg_images/pink.jpg);
+  background-position: 1rem;
+  color: rgb(231, 250, 151);
+  font-style: oblique;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/*-------------------------------boks 20--------------------------------*/
+
+.box20 .content {
+  background-image: url(bg_images/lionel-messi-celebrates-after-their-sides-third-goal-by-news-photo-1686170172.avif);
+  background-size: 7rem;
+  font-size: 2rem;
+  word-spacing: 94px;
+  color: #bef3ff;
+  font-weight: 600;
+}
